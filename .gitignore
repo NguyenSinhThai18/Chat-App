@@ -1,0 +1,79 @@
+# =========================
+# ENV
+# =========================
+
+.env
+.env.*
+
+# =========================
+# FLUTTER
+# =========================
+
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub/
+build/
+
+# Android
+android/.gradle/
+android/app/debug
+android/app/profile
+android/app/release
+android/local.properties
+
+# iOS
+ios/Pods/
+ios/.symlinks/
+ios/Flutter/Flutter.framework
+ios/Flutter/Flutter.podspec
+
+# macOS
+macos/Pods/
+
+# =========================
+# .NET / ASP.NET CORE
+# =========================
+
+bin/
+obj/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Rider
+.idea/
+
+# ASP.NET
+appsettings.Development.json
+
+# Logs
+*.log
+
+# Nuget
+*.nupkg
+packages/
+
+# Publish
+publish/
+
+# IIS Express
+applicationhost.config
+
+# =========================
+# VS CODE
+# =========================
+
+.vscode/
+
+# =========================
+# OS
+# =========================
+
+.DS_Store
+Thumbs.db
